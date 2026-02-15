@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.36422.26
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{C9674DCB-5085-4A16-B785-4C70DD1589BD}") = "Games_Mart_vr2", "Games_Mart_vr2\Games_Mart_vr2.dtproj", "{71AA0A48-F964-466D-B09C-315583D343E5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Development|Default = Development|Default
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{71AA0A48-F964-466D-B09C-315583D343E5}.Development|Default.ActiveCfg = Development
+		{71AA0A48-F964-466D-B09C-315583D343E5}.Development|Default.Build.0 = Development
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CD67D138-A7E0-46ED-BA5C-782286F72D93}
+	EndGlobalSection
+EndGlobal

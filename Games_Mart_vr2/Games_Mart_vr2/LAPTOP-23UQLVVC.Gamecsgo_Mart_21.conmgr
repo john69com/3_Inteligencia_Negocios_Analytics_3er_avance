@@ -1,0 +1,12 @@
+﻿<?xml version="1.0"?>
+<DTS:ConnectionManager xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:ObjectName="LAPTOP-23UQLVVC.Gamecsgo_Mart_21"
+  DTS:DTSID="{5DE72644-9427-4134-B9EF-A2657D3EA75B}"
+  DTS:CreationName="OLEDB">
+  <DTS:ObjectData>
+    <DTS:ConnectionManager
+      DTS:ConnectRetryCount="1"
+      DTS:ConnectRetryInterval="5"
+      DTS:ConnectionString="Data Source=LAPTOP-23UQLVVC;Initial Catalog=Gamecsgo_Mart_2;Provider=SQLNCLI11.1;Integrated Security=SSPI;Application Name=SSIS-Games_Mart_vr2-{5DE72644-9427-4134-B9EF-A2657D3EA75B}LAPTOP-23UQLVVC.Gamecsgo_Mart_21;Auto Translate=False;" />
+  </DTS:ObjectData>
+</DTS:ConnectionManager>

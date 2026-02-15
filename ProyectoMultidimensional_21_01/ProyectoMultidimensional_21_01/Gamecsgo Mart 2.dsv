@@ -1,0 +1,283 @@
+﻿<DataSourceView xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="41b6c6bd-9a56-4c9a-9e91-ecee0b96b333" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>Gamecsgo Mart 2</ID>
+  <Name>Gamecsgo Mart 2</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:CurrentLayout</Name>
+      <Value>_ALL_TABLES_</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:SchemaRestriction</Name>
+      <Value></Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:RetrieveRelationships</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:Layouts</Name>
+      <Value>
+        <Layouts xmlns="">
+          <Diagram>
+            <Name>_ALL_TABLES_</Name>
+            <DiagramLayout />
+            <ShowRelationshipNames>False</ShowRelationshipNames>
+            <UseDiagramDefaultLayout>True</UseDiagramDefaultLayout>
+            <DiagramViewPortLeft>0</DiagramViewPortLeft>
+            <DiagramViewPortTop>0</DiagramViewPortTop>
+            <DiagramBoundingLeft>0</DiagramBoundingLeft>
+            <DiagramBoundingTop>0</DiagramBoundingTop>
+            <DiagramZoom>100</DiagramZoom>
+          </Diagram>
+        </Layouts>
+      </Value>
+    </Annotation>
+  </Annotations>
+  <DataSourceID>Gamecsgo Mart 2</DataSourceID>
+  <Schema>
+    <xs:schema id="Gamecsgo_x0020_Mart_x0020_2" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop">
+      <xs:element name="Gamecsgo_x0020_Mart_x0020_2" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:design-time-name="db72a727-371e-444e-92be-88f9d18af989">
+        <xs:complexType>
+          <xs:choice minOccurs="0" maxOccurs="unbounded">
+            <xs:element name="dbo_Dim_Evento" msprop:design-time-name="4c90da4a-cfd4-421f-a909-2fc80f57712f" msprop:DbTableName="Dim_Evento" msprop:FriendlyName="Dim_Evento" msprop:DbSchemaName="dbo" msprop:TableType="Table">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="EventoKey" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:design-time-name="3764159f-6e97-4efb-b596-4f66c03cd106" msprop:DbColumnName="EventoKey" msprop:FriendlyName="EventoKey" type="xs:int" />
+                  <xs:element name="IdEventoOLTP" msprop:design-time-name="2096fa30-4880-4374-bd23-da9b80f3f4a8" msprop:DbColumnName="IdEventoOLTP" msprop:FriendlyName="IdEventoOLTP" type="xs:int" />
+                  <xs:element name="TipoEvento" msprop:design-time-name="f04ac9e6-5173-415b-b0eb-9bee10b0fa36" msprop:DbColumnName="TipoEvento" msprop:FriendlyName="TipoEvento" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="Descripcion" msprop:design-time-name="99706220-cd20-4d49-908f-f742a8cf8881" msprop:DbColumnName="Descripcion" msprop:FriendlyName="Descripcion" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="200" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_dim_hora" msprop:design-time-name="9f428ae0-c36b-4943-b677-16a5cf9f251b" msprop:DbTableName="dim_hora" msprop:FriendlyName="dim_hora" msprop:DbSchemaName="dbo" msprop:TableType="Table">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="IdHora" msprop:design-time-name="6f6a980a-e4fb-42bb-b642-7469d086b31e" msprop:DbColumnName="IdHora" msprop:FriendlyName="IdHora" type="xs:int" />
+                  <xs:element name="Hora" msdata:DataType="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" msprop:design-time-name="f31ff7ca-e834-4e71-a0e3-8b2940e9a24a" msprop:DbColumnName="Hora" msprop:FriendlyName="Hora" type="xs:anyType" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Dim_Item" msprop:design-time-name="4fe4f069-c5d3-44d1-83d6-9ee6d0ba15fd" msprop:DbTableName="Dim_Item" msprop:FriendlyName="Dim_Item" msprop:DbSchemaName="dbo" msprop:TableType="Table">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="ItemKey" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:design-time-name="8b83e927-a5a3-4a3c-93f3-0edff747b447" msprop:DbColumnName="ItemKey" msprop:FriendlyName="ItemKey" type="xs:int" />
+                  <xs:element name="TipoObjeto" msprop:design-time-name="349d12ee-0b3a-492e-8244-a63736fc298b" msprop:DbColumnName="TipoObjeto" msprop:FriendlyName="TipoObjeto">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="20" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="Nombre" msprop:design-time-name="23458833-e576-48a8-ba56-968baedca5d1" msprop:DbColumnName="Nombre" msprop:FriendlyName="Nombre">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="300" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="IdItemOLTP" msprop:design-time-name="8bc4d378-fedc-49c8-a34b-be17e3787b91" msprop:DbColumnName="IdItemOLTP" msprop:FriendlyName="IdItemOLTP" type="xs:int" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Dim_Logro" msprop:design-time-name="6e7e3b24-75a9-4e95-93f1-cf2bcad78460" msprop:DbTableName="Dim_Logro" msprop:FriendlyName="Dim_Logro" msprop:DbSchemaName="dbo" msprop:TableType="Table">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="LogroKey" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:design-time-name="30be30bb-4c7c-4797-a072-3e8b598d3cb2" msprop:DbColumnName="LogroKey" msprop:FriendlyName="LogroKey" type="xs:int" />
+                  <xs:element name="IdLogroOLTP" msprop:design-time-name="9e1a674a-4dfd-41ba-a0c6-a85c0495b799" msprop:DbColumnName="IdLogroOLTP" msprop:FriendlyName="IdLogroOLTP" type="xs:int" />
+                  <xs:element name="NombreLogro" msprop:design-time-name="0767154b-12b9-4268-a96f-9c46c40a0afa" msprop:DbColumnName="NombreLogro" msprop:FriendlyName="NombreLogro">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="100" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="Objetivo" msprop:design-time-name="c950731b-e19a-4871-a0f8-dc5d355dce56" msprop:DbColumnName="Objetivo" msprop:FriendlyName="Objetivo" type="xs:int" />
+                  <xs:element name="Puntos" msprop:design-time-name="207e490a-43c7-43ef-b369-b507922b1811" msprop:DbColumnName="Puntos" msprop:FriendlyName="Puntos" type="xs:int" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Dim_Tiempo" msprop:design-time-name="6fb98e68-07dc-4c15-b6d7-0d44f3f152a2" msprop:DbTableName="Dim_Tiempo" msprop:FriendlyName="Dim_Tiempo" msprop:DbSchemaName="dbo" msprop:TableType="Table">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="TiempoKey" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:design-time-name="48524edd-c8ed-4e6c-9774-9ec7cbc7c141" msprop:DbColumnName="TiempoKey" msprop:FriendlyName="TiempoKey" type="xs:int" />
+                  <xs:element name="Fecha" msprop:design-time-name="f8634d0e-516c-4913-9a36-dfaf1617f963" msprop:DbColumnName="Fecha" msprop:FriendlyName="Fecha" type="xs:dateTime" />
+                  <xs:element name="Dia" msprop:design-time-name="4adf97c4-f16b-4a5c-8e5d-934d212cee72" msprop:DbColumnName="Dia" msprop:FriendlyName="Dia" type="xs:int" />
+                  <xs:element name="Semana" msprop:design-time-name="a59305cd-543c-4646-9557-f4c5b902d4c2" msprop:DbColumnName="Semana" msprop:FriendlyName="Semana">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="Mes" msprop:design-time-name="6ddbf7d7-88b9-429c-9627-cc6265c5a9b2" msprop:DbColumnName="Mes" msprop:FriendlyName="Mes" type="xs:int" />
+                  <xs:element name="Trimestre" msprop:design-time-name="60c730db-7d35-4722-a1e5-48eafd84123c" msprop:DbColumnName="Trimestre" msprop:FriendlyName="Trimestre" type="xs:int" />
+                  <xs:element name="Semestre" msprop:design-time-name="3f917b22-3b44-40c1-bb84-36923c68ee36" msprop:DbColumnName="Semestre" msprop:FriendlyName="Semestre" type="xs:int" />
+                  <xs:element name="Anio" msprop:design-time-name="2d047058-50a7-478a-97e7-8925906aaf5d" msprop:DbColumnName="Anio" msprop:FriendlyName="Anio" type="xs:int" />
+                  <xs:element name="MesAnio" msprop:design-time-name="9b8d2c61-c709-402a-adfa-e772a0aab8d0" msprop:DbColumnName="MesAnio" msprop:FriendlyName="MesAnio">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Dim_Usuario" msprop:design-time-name="54db414b-dbfc-4310-9a8a-a86fceba03ae" msprop:DbTableName="Dim_Usuario" msprop:FriendlyName="Dim_Usuario" msprop:DbSchemaName="dbo" msprop:TableType="Table">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="UsuarioKey" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:design-time-name="b72fb81f-02a7-49df-a71b-8bf89756488f" msprop:DbColumnName="UsuarioKey" msprop:FriendlyName="UsuarioKey" type="xs:int" />
+                  <xs:element name="IdUsuarioOLTP" msprop:design-time-name="663072a9-1db0-429c-b6e3-f5e4b06e2ff6" msprop:DbColumnName="IdUsuarioOLTP" msprop:FriendlyName="IdUsuarioOLTP" type="xs:int" />
+                  <xs:element name="Alias" msprop:design-time-name="1d10d6ae-41a9-41c4-b157-16465735afd7" msprop:DbColumnName="Alias" msprop:FriendlyName="Alias">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="Nombre" msprop:design-time-name="c6dd8c7c-4b61-43ed-b042-995a42036dbf" msprop:DbColumnName="Nombre" msprop:FriendlyName="Nombre" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="100" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="Rango" msprop:design-time-name="aceb0bc5-b6a1-4142-a93f-85935b266124" msprop:DbColumnName="Rango" msprop:FriendlyName="Rango" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="30" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="Estado" msprop:design-time-name="a4f938cf-b520-47c7-b76e-2c02fa739d4f" msprop:DbColumnName="Estado" msprop:FriendlyName="Estado" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="10" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Hechos_Inventario_Economia" msprop:design-time-name="3e232cbd-d454-4749-9df8-9bed6e4d7f3b" msprop:DbTableName="Hechos_Inventario_Economia" msprop:FriendlyName="Hechos_Inventario_Economia" msprop:DbSchemaName="dbo" msprop:TableType="Table">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="InventarioKey" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:design-time-name="74db0498-ac7e-4bca-bcd7-e24497aaef4c" msprop:DbColumnName="InventarioKey" msprop:FriendlyName="InventarioKey" type="xs:int" />
+                  <xs:element name="UsuarioKey" msprop:design-time-name="ae15f2da-f1b0-4691-ad21-1177f1bc7e29" msprop:DbColumnName="UsuarioKey" msprop:FriendlyName="UsuarioKey" type="xs:int" />
+                  <xs:element name="ItemKey" msprop:design-time-name="e060fed7-f4f4-477b-986b-2dbe20366a2d" msprop:DbColumnName="ItemKey" msprop:FriendlyName="ItemKey" type="xs:int" />
+                  <xs:element name="FechaObtencionKey" msprop:design-time-name="603a5703-811e-405d-97ff-37f0b3e27640" msprop:DbColumnName="FechaObtencionKey" msprop:FriendlyName="FechaObtencionKey" type="xs:int" />
+                  <xs:element name="FechaVentaKey" msprop:design-time-name="11e56237-5800-455b-9f7e-8f786da8c830" msprop:DbColumnName="FechaVentaKey" msprop:FriendlyName="FechaVentaKey" type="xs:int" minOccurs="0" />
+                  <xs:element name="EventoKey" msprop:design-time-name="0fe68ca4-3842-4057-ba9d-13bfbf45ce0e" msprop:DbColumnName="EventoKey" msprop:FriendlyName="EventoKey" type="xs:int" minOccurs="0" />
+                  <xs:element name="Cantidad" msprop:design-time-name="2dfea3c3-3e1b-4fb2-adb1-117b6073e4e3" msprop:DbColumnName="Cantidad" msprop:FriendlyName="Cantidad" type="xs:int" />
+                  <xs:element name="Costo" msprop:design-time-name="d6a13593-dfe5-4e73-9219-76bc443bcbe9" msprop:DbColumnName="Costo" msprop:FriendlyName="Costo" type="xs:decimal" />
+                  <xs:element name="ValorActual" msprop:design-time-name="4edf565f-a8b9-4c17-b9b3-71c8e6c918e7" msprop:DbColumnName="ValorActual" msprop:FriendlyName="ValorActual" type="xs:decimal" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Hechos_Progreso_Logros" msprop:design-time-name="fb7acbb1-b8f4-41c8-8ed7-52c5cdd61f31" msprop:DbTableName="Hechos_Progreso_Logros" msprop:FriendlyName="Hechos_Progreso_Logros" msprop:DbSchemaName="dbo" msprop:TableType="Table">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="UsuarioKey" msprop:design-time-name="82a8fbb5-7c4b-4ae7-a77a-546933c14918" msprop:DbColumnName="UsuarioKey" msprop:FriendlyName="UsuarioKey" type="xs:int" />
+                  <xs:element name="LogroKey" msprop:design-time-name="4a434959-68c6-452c-b17e-1778da6930fa" msprop:DbColumnName="LogroKey" msprop:FriendlyName="LogroKey" type="xs:int" />
+                  <xs:element name="FechaInicioKey" msprop:design-time-name="695790f7-cb68-4911-b368-a9d8cb6b7d08" msprop:DbColumnName="FechaInicioKey" msprop:FriendlyName="FechaInicioKey" type="xs:int" />
+                  <xs:element name="FechaCompletadoKey" msprop:design-time-name="ddf79765-a19a-4e5f-af90-aa306e0f66f8" msprop:DbColumnName="FechaCompletadoKey" msprop:FriendlyName="FechaCompletadoKey" type="xs:int" minOccurs="0" />
+                  <xs:element name="ProgresoActual" msprop:design-time-name="bbb73cf1-b517-497c-a2e7-02f0ba30d38f" msprop:DbColumnName="ProgresoActual" msprop:FriendlyName="ProgresoActual" type="xs:int" minOccurs="0" />
+                  <xs:element name="Completado" msprop:design-time-name="a5b20576-a311-4fb4-b84d-b0de4e6172af" msprop:DbColumnName="Completado" msprop:FriendlyName="Completado" type="xs:boolean" />
+                  <xs:element name="DiasParaCompletar" msprop:design-time-name="bdd1f31d-4eec-4e94-a2fe-276d8cb714a7" msprop:DbColumnName="DiasParaCompletar" msprop:FriendlyName="DiasParaCompletar" type="xs:int" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+          </xs:choice>
+        </xs:complexType>
+        <xs:unique name="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_Dim_Evento" />
+          <xs:field xpath="EventoKey" />
+        </xs:unique>
+        <xs:unique name="dbo_dim_hora_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_dim_hora" />
+          <xs:field xpath="IdHora" />
+        </xs:unique>
+        <xs:unique name="dbo_Dim_Item_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_Dim_Item" />
+          <xs:field xpath="ItemKey" />
+        </xs:unique>
+        <xs:unique name="dbo_Dim_Logro_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_Dim_Logro" />
+          <xs:field xpath="LogroKey" />
+        </xs:unique>
+        <xs:unique name="dbo_Dim_Tiempo_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_Dim_Tiempo" />
+          <xs:field xpath="TiempoKey" />
+        </xs:unique>
+        <xs:unique name="dbo_Dim_Usuario_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_Dim_Usuario" />
+          <xs:field xpath="UsuarioKey" />
+        </xs:unique>
+        <xs:unique name="dbo_Hechos_Inventario_Economia_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_Hechos_Inventario_Economia" />
+          <xs:field xpath="InventarioKey" />
+        </xs:unique>
+        <xs:unique name="dbo_Hechos_Progreso_Logros_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_Hechos_Progreso_Logros" />
+          <xs:field xpath="UsuarioKey" />
+          <xs:field xpath="LogroKey" />
+        </xs:unique>
+        <xs:keyref name="FK__Hechos_Pr__Logro__4CA06362" refer="dbo_Dim_Logro_Constraint1">
+          <xs:selector xpath=".//dbo_Hechos_Progreso_Logros" />
+          <xs:field xpath="LogroKey" />
+        </xs:keyref>
+        <xs:keyref name="FK__Hechos_Pr__Fecha__4AB81AF0" refer="dbo_Dim_Tiempo_Constraint1">
+          <xs:selector xpath=".//dbo_Hechos_Progreso_Logros" />
+          <xs:field xpath="FechaInicioKey" />
+        </xs:keyref>
+        <xs:keyref name="FK__Hechos_Pr__Usuar__4D94879B" refer="dbo_Dim_Usuario_Constraint1">
+          <xs:selector xpath=".//dbo_Hechos_Progreso_Logros" />
+          <xs:field xpath="UsuarioKey" />
+        </xs:keyref>
+        <xs:keyref name="FK__Hechos_Pr__Fecha__4BAC3F29" refer="dbo_Dim_Tiempo_Constraint1">
+          <xs:selector xpath=".//dbo_Hechos_Progreso_Logros" />
+          <xs:field xpath="FechaCompletadoKey" />
+        </xs:keyref>
+        <xs:keyref name="FK__Hechos_In__Usuar__49C3F6B7" refer="dbo_Dim_Usuario_Constraint1">
+          <xs:selector xpath=".//dbo_Hechos_Inventario_Economia" />
+          <xs:field xpath="UsuarioKey" />
+        </xs:keyref>
+        <xs:keyref name="FK__Hechos_In__Fecha__46E78A0C" refer="dbo_Dim_Tiempo_Constraint1">
+          <xs:selector xpath=".//dbo_Hechos_Inventario_Economia" />
+          <xs:field xpath="FechaObtencionKey" />
+        </xs:keyref>
+        <xs:keyref name="FK__Hechos_In__ItemK__48CFD27E" refer="dbo_Dim_Item_Constraint1">
+          <xs:selector xpath=".//dbo_Hechos_Inventario_Economia" />
+          <xs:field xpath="ItemKey" />
+        </xs:keyref>
+        <xs:keyref name="FK__Hechos_In__Fecha__47DBAE45" refer="dbo_Dim_Tiempo_Constraint1">
+          <xs:selector xpath=".//dbo_Hechos_Inventario_Economia" />
+          <xs:field xpath="FechaVentaKey" />
+        </xs:keyref>
+        <xs:keyref name="FK__Hechos_In__Event__45F365D3" refer="Constraint1">
+          <xs:selector xpath=".//dbo_Hechos_Inventario_Economia" />
+          <xs:field xpath="EventoKey" />
+        </xs:keyref>
+      </xs:element>
+    </xs:schema>
+    <Gamecsgo_x0020_Mart_x0020_2 xmlns="" />
+  </Schema>
+</DataSourceView>
